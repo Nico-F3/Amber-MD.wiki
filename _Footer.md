@@ -1,1 +1,1 @@
-Final temperature of the system after equilibration, made with pandas
+Final temperature and RSMD of the system after equilibration, made with pandas
